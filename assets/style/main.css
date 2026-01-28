@@ -1,0 +1,29 @@
+h1{
+    color: red;
+    text-align: center;
+    text-decoration: underline;
+    font-family: "Bitstream Charter";
+    font-size: 70px;
+}
+p{
+    background-color: plum;
+    color: brown;
+    text-align: center;
+    font-size: 60px;
+}
+.carousel-inner{
+
+    max-height: 100vh;
+    max-width: 100vw;
+    height: auto;
+    width: auto;
+}
+form{
+    border-radius: 15px;
+}
+iframe{
+    border-radius: 15px;
+}
+.container{
+    border-radius: 15px;
+}
